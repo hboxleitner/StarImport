@@ -1,4 +1,6 @@
 # StarImport
+
+[Alle Apps / All apps](https://hboxleitner.github.io/)
 StarImport for iPad – Official documentation and support.
 
 Version 1.1 adds direct import into Apple Photos, alongside the existing Lightroom workflow.
